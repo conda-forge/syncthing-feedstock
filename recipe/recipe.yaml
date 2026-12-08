@@ -1,5 +1,5 @@
 context:
-  version: "2.1.7"
+  version: "2.2.0"
 
 package:
   name: syncthing
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/syncthing/syncthing/archive/v${{ version }}.tar.gz
-  sha256: e9794cab0adf5b0a59d9b631e994dce055c57cb805228555bdfa68118be4bd0a
+  sha256: 53366a604eb942cb2a5b327912a6b94d70f9e47503503fbc5b045de2b6d307cb
 
 build:
   number: 0
